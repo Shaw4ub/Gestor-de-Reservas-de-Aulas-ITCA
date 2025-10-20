@@ -1,0 +1,9 @@
+========================================
+   LISTADO DE RESERVAS
+========================================
+
+Fecha de generación: 19/10/2025 21:16:42
+Total de reservas: 1
+
+[1] CLASE - AAA999 | 20/04/2026 | 02:00-04:00 | Ing Alfredo | Estado: Activa | Materia: Ciencia | Grupo: DS321 | Estudiantes: 29
+----------------------------------------

@@ -1,0 +1,37 @@
+╔════════════════════════════════════════════════════════════╗
+║          REPORTE COMPLETO - SISTEMA ITCA RESERVAS          ║
+╚════════════════════════════════════════════════════════════╝
+
+Fecha de generación: 19/10/2025 21:21:54
+
+========================================
+   TOP 3 AULAS CON MÁS HORAS RESERVADAS
+========================================
+
+1. Aula: AAA999 - Aula de informatica
+   Total horas reservadas: 2.00 horas
+
+2. Aula: AAA111 - Aula de informatica pra
+   Total horas reservadas: 1.00 horas
+
+
+
+========================================
+   OCUPACIÓN POR TIPO DE AULA
+========================================
+
+Teorica        :   1 reservas (50.0%)
+Practica       :   1 reservas (50.0%)
+
+Total reservas: 2
+
+
+========================================
+   DISTRIBUCIÓN POR TIPO DE RESERVA
+========================================
+
+PRACTICA       :   1 reservas (50.0%)
+CLASE          :   1 reservas (50.0%)
+
+Total reservas: 2
+
